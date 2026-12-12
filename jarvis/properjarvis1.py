@@ -8,8 +8,8 @@ from openai import OpenAI
 from gtts import gTTS
 
 # Load API keys securely from environment variables
-api_key = os.getenv("sk-proj-HPC_CEQNt-Cr8wh5R2aVz-Djnc3erkQajIZFzqYStbA4akgixm-tkBw5l7G52_Gv_m7TmijMmVT3BlbkFJmFz7iOALQrvnUcKhJKXsNR00PIovb9aQ0Xqh__Ln4aLKCqBGakbuBQcRnj8217lYqjIkfNc9I")
-newsapi = os.getenv("5dd4c1d7f52448eb9628b30a0636d6e4")
+api_key = os.getenv("API KEY HERE")
+newsapi = os.getenv("KEY HERE")
 
 if not api_key:
     print("OpenAI API key is missing! Set the OPENAI_API_KEY environment variable.")
