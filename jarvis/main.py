@@ -7,10 +7,10 @@ from openai import OpenAI
 
 recognizer = sr.Recognizer()
 engine = pyttsx3.init()
-newsapi = "5dd4c1d7f52448eb9628b30a0636d6e4"
+newsapi = "Your APi Key"
 
 def aiProcess(command):
-    client = OpenAI(api_key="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",
+    client = OpenAI(api_key="Ypur-API_Key",
     )
 
     completion = client.chat.completions.create(
