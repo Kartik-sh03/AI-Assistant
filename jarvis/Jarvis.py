@@ -12,7 +12,7 @@ import os
 
 recognizer = sr.Recognizer()
 engine = pyttsx3.init() 
-newsapi = "5dd4c1d7f52448eb9628b30a0636d6e4"
+newsapi = ""your-api-key"
 
 def speak_old(text):
     engine.say(text)
